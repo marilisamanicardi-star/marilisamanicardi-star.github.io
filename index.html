@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marilisa Manicardi – Social Media Manager</title>
+<meta name="description" content="Marilisa Manicardi, Social Media Manager e Brand Strategist freelance. Strategia, contenuti e community in italiano, inglese e spagnolo.">
+<meta property="og:title" content="Marilisa Manicardi – Social Media Manager">
+<meta property="og:description" content="Strategia, contenuti e campagne per brand che vogliono farsi notare. IT / EN / ES.">
+<meta property="og:image" content="img/marilisa-hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400..700&family=DM+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F3EADB;--cream2:#EADFCB;--bord:#6B1A2B;--blue:#A9CBE8;--ink:#2A1A1D;--mute:#6A5850}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--bord)}a:hover{color:var(--ink)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1280px;margin:0 auto;padding-left:32px;padding-right:32px}
+.mono{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em}
+.label{font-family:'DM Mono',monospace;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--bord)}
+.h2{margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(40px,6vw,88px);line-height:.95;letter-spacing:-.03em}
+.h2 em{color:var(--bord)}
+.pill{display:inline-block;border-radius:99px;font-weight:600}
+.btn{display:inline-block;text-decoration:none;border-radius:99px;font-weight:700;transition:transform .15s;cursor:pointer;font-family:inherit;font-size:16px}
+.btn:hover{transform:translateY(-2px)}
+#langs{display:flex;gap:6px;font-family:'DM Mono',monospace;font-size:13px}
+#langs button{font:inherit;cursor:pointer;border:1.5px solid var(--bord);background:transparent;color:var(--bord);padding:9px 14px;border-radius:99px}
+#langs button.on{background:var(--bord);color:var(--cream)}
+nav a{text-decoration:none;color:var(--ink);padding:10px 0}
+.sub{font-size:.55em;color:var(--mute);letter-spacing:0}
+.svc{display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,1.6fr) 230px;align-items:start;gap:12px 32px;padding:28px 0;border-bottom:1.5px solid var(--ink)}
+.svc .tag{justify-self:start;text-align:center;margin-top:6px}
+.svc .n{padding-top:20px}
+.svc p{padding-top:12px}
+@media(max-width:900px){.svc{grid-template-columns:44px 1fr;gap:10px 16px}.svc p,.svc .tag{grid-column:2}}
+.svc .n{font-family:'DM Mono',monospace;font-size:14px;color:var(--bord)}
+.svc h3{margin:0;font-family:'Fraunces',serif;font-weight:500;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+.svc p{margin:0;font-size:17px;line-height:1.5;color:var(--mute)}
+.svc .tag{padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600}
+.small{background:var(--cream2);border:2px solid var(--bord);border-radius:24px;overflow:hidden;flex:1 1 280px}
+.small .top{height:150px}
+.small .body{padding:20px 24px 28px}
+.small h3{margin:0 0 8px;font-family:'Fraunces',serif;font-weight:500;font-size:26px;line-height:1.1}
+.small p{margin:0;font-size:15px;line-height:1.45;color:var(--mute)}
+.proj{position:relative;padding:0 0 14px 14px}
+.proj .card{position:relative;background:var(--cream);border:2px solid var(--bord);border-radius:28px;overflow:hidden}
+.proj .card .pad{padding:28px 32px 36px}
+.proj .card h3{margin:16px 0 4px;font-family:'Fraunces',serif;font-weight:500;font-size:36px;letter-spacing:-.02em}
+.proj .card p{margin:0;font-size:16px;line-height:1.55}
+.ribbon{position:absolute;top:-10px;width:26px;height:270px;background:var(--bord);border-radius:0 0 4px 4px;box-shadow:0 0 0 2px var(--cream)}
+.tchip{font-family:'DM Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em;padding:6px 12px;border-radius:99px}
+.note{padding:30px 28px;flex:0 1 340px}
+.note p{margin:12px 0 24px;font-family:'Caveat',cursive;font-size:26px;line-height:1.2}
+.note .who{font-family:'DM Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.note .q{font-family:'Fraunces',serif;font-size:56px;line-height:.6}
+form label{display:block;font-family:'DM Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px;color:var(--bord)}
+form input,form select,form textarea{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#FBF6EC;border:2px solid var(--bord);border-radius:16px;padding:14px 16px}
+form input:focus,form select:focus,form textarea:focus{outline:3px solid var(--blue)}
+.field{margin-bottom:20px}
+.hp{position:absolute;left:-9999px}
+@media(max-width:640px){.wrap{padding-left:20px;padding-right:20px}.ribbon{display:none}.proj{padding-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<div class="wrap" style="padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+  <a href="#top" style="font-family:'Fraunces',serif;font-weight:600;font-size:28px;text-decoration:none;color:var(--bord);letter-spacing:-.02em">MM<span style="color:var(--blue)">.</span></a>
+  <nav class="mono" style="display:flex;flex-wrap:wrap;gap:8px 28px;font-size:13px">
+    <a href="#expertise" data-t="nav_exp"></a>
+    <a href="#servizi" data-t="nav_serv"></a>
+    <a href="#portfolio" data-t="nav_port"></a>
+    <a href="#scrivimi" data-t="nav_write"></a>
+    <a href="#parole" data-t="nav_words"></a>
+    <a href="#contatti" data-t="nav_cont"></a>
+  </nav>
+  <div id="langs"><button data-lang="it">IT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
+</div>
+
+<!-- HERO -->
+<div id="top" class="wrap" style="padding-top:24px;padding-bottom:72px">
+  <div class="mono" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--mute)">
+    <span data-t="hero_roles"></span>
+    <span data-t="hero_where"></span>
+  </div>
+  <h1 style="margin:20px 0 0;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(56px,12.5vw,176px);line-height:.88;letter-spacing:-.04em;color:var(--bord)">Marilisa<br><span style="font-style:italic;margin-left:clamp(0px,9vw,140px)">Manicardi</span></h1>
+
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:32px;margin-top:48px">
+    <div style="flex:1 1 220px;display:flex;flex-direction:column;align-items:flex-end;gap:14px;min-width:0">
+      <span class="pill" style="background:var(--bord);color:var(--cream);padding:14px 24px;transform:rotate(-3deg)" data-t="tag1"></span>
+      <span class="pill" style="background:var(--blue);padding:14px 24px;transform:rotate(2deg)" data-t="tag2"></span>
+      <span class="pill" style="border:2px solid var(--bord);color:var(--bord);padding:12px 24px;transform:rotate(-1deg)" data-t="tag3"></span>
+      <span class="pill" style="background:var(--blue);padding:14px 24px;transform:rotate(1.5deg)" data-t="tag4"></span>
+    </div>
+    <div style="flex:0 0 auto;position:relative;width:min(340px,80vw);margin-top:36px">
+      <div aria-hidden="true" style="position:absolute;inset:18px -18px -18px 18px;border-radius:999px 999px 24px 24px;background-color:var(--blue);background-image:radial-gradient(var(--bord) 20%,transparent 21%);background-size:26px 26px;border:3px solid var(--bord)"></div>
+      <img src="img/marilisa-hero.jpg" alt="Ritratto di Marilisa Manicardi" width="900" height="1350" style="position:relative;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:999px 999px 24px 24px;border:3px solid var(--bord);background:var(--cream2)">
+      <div style="position:absolute;left:-8px;top:-40px;font-family:'Caveat',cursive;font-size:30px;color:var(--bord);transform:rotate(-8deg);white-space:nowrap" data-t="hero_hi"></div>
+    </div>
+    <div style="flex:1 1 220px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;min-width:0">
+      <span class="pill" style="background:var(--blue);padding:14px 24px;transform:rotate(3deg)" data-t="tag5"></span>
+      <span class="pill" style="background:var(--bord);color:var(--cream);padding:14px 24px;transform:rotate(-2deg)" data-t="tag6"></span>
+      <span class="pill" style="border:2px solid var(--bord);color:var(--bord);padding:12px 24px;transform:rotate(1deg)" data-t="tag7"></span>
+      <span class="pill" style="background:var(--blue);padding:14px 24px;transform:rotate(-2.5deg)" data-t="tag8"></span>
+    </div>
+  </div>
+
+  <div style="margin-top:56px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px">
+    <p style="margin:0;max-width:560px;font-family:'Fraunces',serif;font-size:clamp(24px,2.6vw,34px);line-height:1.2;letter-spacing:-.01em" data-t="hero_line"></p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn" href="#scrivimi" style="background:var(--bord);color:var(--cream);padding:16px 28px" data-t="btn_talk"></a>
+      <a class="btn" href="#portfolio" style="border:2px solid var(--bord);color:var(--bord);padding:14px 28px" data-t="btn_work"></a>
+    </div>
+  </div>
+</div>
+
+<!-- STRIPE -->
+<div style="background-image:repeating-linear-gradient(90deg,var(--blue) 0 28px,var(--cream) 28px 56px);padding:14px 0;border-top:2px solid var(--bord);border-bottom:2px solid var(--bord)">
+  <div class="mono" style="background:var(--bord);color:var(--cream);font-size:14px;letter-spacing:.12em;padding:14px 32px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center;text-align:center" id="strip"></div>
+</div>
+
+<!-- EXPERTISE -->
+<div id="expertise" class="wrap" style="padding-top:112px;padding-bottom:40px">
+  <div class="label">01 — <span data-t="nav_exp"></span></div>
+  <div style="display:flex;flex-wrap:wrap;gap:48px;margin-top:20px;align-items:flex-start">
+    <h2 class="h2" style="flex:1 1 420px" data-t="exp_title"></h2>
+    <div style="flex:1 1 380px;display:flex;flex-wrap:wrap;gap:28px;padding-top:12px;align-items:flex-start">
+      <div style="flex:1 1 260px;display:flex;flex-direction:column;gap:20px">
+        <p style="margin:0;font-size:19px;line-height:1.55" data-t="exp_p1"></p>
+        <p style="margin:0;font-size:19px;line-height:1.55;color:var(--mute)" data-t="exp_p2"></p>
+      </div>
+      <img src="img/marilisa-lavoro.jpg" alt="Marilisa al lavoro con il portatile" width="700" height="1117" loading="lazy" style="flex:0 0 190px;width:190px;max-width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 20px 20px;border:3px solid var(--bord);margin:0 auto">
+    </div>
+  </div>
+
+  <div style="margin-top:64px;display:flex;flex-wrap:wrap;gap:20px">
+    <div style="flex:1 1 220px;background:var(--bord);color:var(--cream);border-radius:28px;padding:32px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-family:'Fraunces',serif;font-size:84px;line-height:1;letter-spacing:-.04em">+5</div>
+      <div class="mono" style="font-size:13px" data-t="stat1"></div>
+    </div>
+    <div style="flex:1 1 220px;background:var(--blue);border-radius:28px;padding:32px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-family:'Fraunces',serif;font-size:84px;line-height:1;letter-spacing:-.04em">100+</div>
+      <div class="mono" style="font-size:13px" data-t="stat2"></div>
+    </div>
+    <div style="flex:1 1 220px;border:2px solid var(--bord);border-radius:28px;padding:32px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="font-family:'Fraunces',serif;font-size:64px;line-height:1;letter-spacing:-.04em;color:var(--bord);font-style:italic" data-t="stat3_big"></div>
+      <div class="mono" style="font-size:13px" data-t="stat3"></div>
+    </div>
+    <div style="flex:1 1 220px;border-radius:28px;padding:32px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between;background-color:var(--cream2);background-image:radial-gradient(var(--bord) 18%,transparent 19%);background-size:20px 20px">
+      <div style="font-family:'Fraunces',serif;font-size:84px;line-height:1;letter-spacing:-.04em;color:var(--bord)"><span style="background:var(--cream2);padding:0 10px;border-radius:16px">3</span></div>
+      <div><span class="mono" style="background:var(--cream2);padding:4px 10px;border-radius:99px;font-size:13px" data-t="stat4"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVIZI -->
+<div id="servizi" class="wrap" style="padding-top:96px;padding-bottom:40px">
+  <div class="label">02 — <span data-t="nav_serv"></span></div>
+  <h2 class="h2" style="margin:20px 0 48px" data-t="serv_title"></h2>
+  <div style="border-top:2px solid var(--ink)">
+    <div class="svc"><span class="n">01</span><h3 data-t="s1h"></h3><p data-t="s1p"></p><span class="tag" style="background:var(--bord);color:var(--cream)" data-t="s1t"></span></div>
+    <div class="svc"><span class="n">02</span><h3 data-t="s2h"></h3><p data-t="s2p"></p><span class="tag" style="background:var(--blue)" data-t="s2t"></span></div>
+    <div class="svc"><span class="n">03</span><h3 data-t="s3h"></h3><p data-t="s3p"></p><span class="tag" style="border:2px solid var(--bord);color:var(--bord);padding:8px 18px" data-t="s3t"></span></div>
+    <div class="svc"><span class="n">04</span><h3 data-t="s4h"></h3><p data-t="s4p"></p><span class="tag" style="background:var(--bord);color:var(--cream)" data-t="s4t"></span></div>
+    <div class="svc"><span class="n">05</span><h3 data-t="s5h"></h3><p data-t="s5p"></p><span class="tag" style="background:var(--blue)" data-t="s5t"></span></div>
+  </div>
+</div>
+
+<!-- LINGUE -->
+<div class="wrap" style="padding-top:72px;padding-bottom:40px">
+  <div style="border-radius:36px;overflow:hidden;border:3px solid var(--bord);display:flex;flex-wrap:wrap;background:var(--bord);color:var(--cream)">
+    <div style="flex:1 1 420px;padding:48px 44px;display:flex;flex-direction:column;gap:20px;justify-content:center">
+      <div style="font-family:'Caveat',cursive;font-size:32px;color:var(--blue);transform:rotate(-3deg);transform-origin:left" data-t="lang_hand"></div>
+      <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.03em" data-t="lang_title"></h2>
+      <p style="margin:0;font-size:18px;line-height:1.55;color:var(--cream2)" data-t="lang_text"></p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <span class="pill" style="background:var(--cream);color:var(--bord);padding:10px 20px">Italiano</span>
+        <span class="pill" style="background:var(--blue);color:var(--ink);padding:10px 20px">English</span>
+        <span class="pill" style="background:var(--cream);color:var(--bord);padding:10px 20px">Español</span>
+      </div>
+    </div>
+    <div style="flex:1 1 280px;min-height:320px;position:relative;background-color:var(--blue);background-image:repeating-linear-gradient(90deg,var(--cream) 0 30px,transparent 30px 60px)">
+      <img src="img/marilisa-righe.jpg" alt="Marilisa con una tazza di caffè davanti al portatile" width="900" height="1125" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div id="portfolio" class="wrap" style="padding-top:96px;padding-bottom:40px">
+  <div class="label">03 — <span data-t="nav_port"></span></div>
+  <h2 class="h2" style="margin:20px 0 16px" data-t="port_title"></h2>
+  <p style="margin:0 0 56px;max-width:520px;font-size:18px;line-height:1.5;color:var(--mute)" data-t="port_sub"></p>
+
+  <div style="display:flex;flex-wrap:wrap;gap:36px 28px">
+    <!-- Ciao -->
+    <div class="proj" style="flex:1 1 520px">
+      <div style="position:absolute;inset:14px 0 0 28px;background:var(--blue);border-radius:28px;border:2px solid var(--bord);transform:rotate(1.5deg)"></div>
+      <div style="position:absolute;inset:10px 0 0 18px;background:var(--cream2);border-radius:28px;border:2px solid var(--bord);transform:rotate(-1deg)"></div>
+      <div class="card">
+        <div style="height:220px;background-color:var(--bord);background-image:repeating-linear-gradient(90deg,var(--cream) 0 24px,transparent 24px 48px)"></div>
+        <div class="pad">
+          <span class="tchip" style="background:var(--bord);color:var(--cream)" data-t="pro_label"></span>
+          <h3>Ciao Comunicazione</h3>
+          <div class="mono" style="font-size:13px;color:var(--mute);margin-bottom:14px;text-transform:none" data-t="ciao_sub"></div>
+          <p data-t="ciao_p"></p>
+        </div>
+      </div>
+      <div class="ribbon" aria-hidden="true" style="right:64px"></div>
+    </div>
+    <!-- Four Exclusive -->
+    <div class="proj" style="flex:1 1 420px">
+      <div style="position:absolute;inset:14px 0 0 24px;background:var(--bord);border-radius:28px;transform:rotate(-1.5deg)"></div>
+      <div class="card">
+        <div style="height:220px;background-color:var(--blue);background-image:radial-gradient(var(--bord) 20%,transparent 21%);background-size:26px 26px"></div>
+        <div class="pad">
+          <span class="tchip" style="background:var(--blue);color:var(--ink)" data-t="collab_label"></span>
+          <h3 style="margin-bottom:14px">Four Exclusive</h3>
+          <p data-t="four_p"></p>
+        </div>
+      </div>
+      <div class="ribbon" aria-hidden="true" style="right:56px"></div>
+    </div>
+    <!-- Piccoli -->
+    <div class="small"><div class="top" style="background-image:repeating-linear-gradient(90deg,var(--blue) 0 20px,var(--cream2) 20px 40px)"></div><div class="body"><h3>Colvin</h3><p data-t="p_colvin"></p></div></div>
+    <div class="small"><div class="top" style="background-image:radial-gradient(var(--bord) 20%,transparent 21%);background-size:22px 22px"></div><div class="body"><h3>Cocunat</h3><p data-t="p_cocunat"></p></div></div>
+    <div class="small"><div class="top" style="background-image:repeating-linear-gradient(90deg,var(--bord) 0 20px,var(--cream2) 20px 40px)"></div><div class="body"><h3>Elvi Nail Space</h3><p data-t="p_elvi"></p></div></div>
+    <div class="small"><div class="top" style="background-color:var(--blue);background-image:radial-gradient(var(--cream) 20%,transparent 21%);background-size:22px 22px"></div><div class="body"><h3>Mirel Hair Artist</h3><p data-t="p_mirel"></p></div></div>
+    <div class="small"><div class="top" style="background-image:repeating-linear-gradient(90deg,var(--cream) 0 20px,var(--blue) 20px 40px)"></div><div class="body"><h3>Casa del Talento</h3><p data-t="p_casa"></p></div></div>
+    <div class="small"><div class="top" style="background-color:var(--cream2);background-image:radial-gradient(var(--blue) 24%,transparent 25%);background-size:22px 22px"></div><div class="body"><h3>Opificio Ceramico &amp; Still Leben</h3><p data-t="p_opif"></p></div></div>
+  </div>
+</div>
+
+<!-- SCRIVIMI -->
+<div id="scrivimi" class="wrap" style="padding-top:112px;padding-bottom:40px">
+  <div class="label">04 — <span data-t="nav_write"></span></div>
+  <div style="display:flex;flex-wrap:wrap;gap:48px;margin-top:20px">
+    <h2 class="h2" style="flex:1 1 380px" data-t="form_title"></h2>
+    <form id="contactForm" style="flex:1 1 420px;background:var(--cream2);border:2px solid var(--bord);border-radius:28px;padding:32px">
+      <div class="field"><label for="f_name" data-t="f_name"></label><input id="f_name" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="f_brand" data-t="f_brand"></label><input id="f_brand" name="brand" autocomplete="organization"></div>
+      <div class="field"><label for="f_goal" data-t="f_goal"></label><textarea id="f_goal" name="goal" rows="3" required></textarea></div>
+      <div class="field"><label for="f_service" data-t="f_service"></label>
+        <select id="f_service" name="service">
+          <option data-t="s1h"></option><option data-t="s2h"></option><option data-t="s3h"></option><option data-t="s4h"></option><option data-t="s5h"></option><option data-t="f_other"></option>
+        </select></div>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" style="background:var(--bord);color:var(--cream);padding:16px 28px;border:0" data-t="f_send"></button>
+      <p id="formMsg" role="status" style="margin:18px 0 0;font-size:16px;line-height:1.5;color:var(--bord)"></p>
+    </form>
+  </div>
+</div>
+
+<!-- PAROLE -->
+<div id="parole" class="wrap" style="padding-top:112px;padding-bottom:40px">
+  <div class="label">05 — <span data-t="nav_words"></span></div>
+  <h2 class="h2" style="margin:20px 0 64px" data-t="words_title"></h2>
+  <div id="notes" style="display:flex;flex-wrap:wrap;gap:36px 28px;justify-content:center"></div>
+
+  <div style="margin-top:72px;border:2px dashed var(--bord);border-radius:28px;padding:36px 32px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between">
+    <div style="flex:1 1 380px">
+      <h3 style="margin:0 0 8px;font-family:'Fraunces',serif;font-weight:500;font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em" data-t="leave_title"></h3>
+      <p style="margin:0;font-size:17px;line-height:1.5;color:var(--mute)" data-t="leave_text"></p>
+    </div>
+    <a id="leaveBtn" class="btn" href="#" target="_blank" rel="noopener" style="background:var(--bord);color:var(--cream);padding:16px 28px;display:none" data-t="leave_btn"></a>
+  </div>
+</div>
+
+<!-- CONTATTI -->
+<div id="contatti" style="margin-top:96px;background:var(--bord);color:var(--cream);position:relative">
+  <div style="height:28px;background-image:repeating-linear-gradient(90deg,var(--blue) 0 28px,var(--cream) 28px 56px)"></div>
+  <div class="wrap" style="padding-top:88px;padding-bottom:56px">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+      <div style="flex:1 1 520px">
+        <div class="label" style="color:var(--blue)">06 — <span data-t="nav_cont"></span></div>
+        <h2 style="margin:20px 0 40px;font-family:'Fraunces',serif;font-weight:400;font-size:clamp(52px,10vw,150px);line-height:.9;letter-spacing:-.04em" data-t="cont_title"></h2>
+        <div style="display:flex;flex-wrap:wrap;gap:16px">
+          <a class="btn" href="mailto:marilisa.manicardi@icloud.com" style="background:var(--cream);color:var(--bord);padding:18px 32px">marilisa.manicardi@icloud.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/marilisamanicardi" target="_blank" rel="noopener" style="background:var(--blue);color:var(--ink);padding:18px 32px">LinkedIn</a>
+          <a id="igBtn" class="btn" href="#" target="_blank" rel="noopener" style="border:2px solid var(--cream);color:var(--cream);padding:16px 32px;display:none">Instagram</a>
+        </div>
+      </div>
+      <img src="img/marilisa-contatti.jpg" alt="Marilisa Manicardi sorride" width="800" height="1200" loading="lazy" style="flex:0 0 auto;width:min(260px,70vw);aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;border-radius:999px 999px 24px 24px;border:3px solid var(--blue)">
+    </div>
+    <div class="mono" style="margin-top:72px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:var(--blue)">
+      <span>© 2026 Marilisa Manicardi</span><span data-t="foot_where"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ===== IMPOSTAZIONI DA COMPLETARE (link che arrivano dopo) ===== */
+var SHEET_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSe3kisRKgt_L-BEjY_BkBndNdxNpG1Rn-326eTXLT6sZhKnjqWNE4Ezcl31lYCsZFjmycM7jHkWBPB/pub?gid=211352545&single=true&output=csv";   // link CSV del foglio Google "Pubblicati" (commenti approvati)
+var FORM_URL  = "https://docs.google.com/forms/d/e/1FAIpQLSe2QBJsk--ENigDPDsvEg3G7FhDV6eIYU8fRHQF0oTjXBdP5Q/viewform";   // link del Google Form dove lasciare un commento
+var INSTAGRAM = "";   // es. "https://www.instagram.com/tuonome"
+var EMAIL     = "marilisa.manicardi@icloud.com";
+
+var T = {
+ nav_exp:{it:"Expertise",en:"Expertise",es:"Experiencia"},
+ nav_serv:{it:"Servizi",en:"Services",es:"Servicios"},
+ nav_port:{it:"Portfolio",en:"Portfolio",es:"Portafolio"},
+ nav_write:{it:"Scrivimi",en:"Write to me",es:"Escríbeme"},
+ nav_words:{it:"Parole",en:"Words",es:"Palabras"},
+ nav_cont:{it:"Contatti",en:"Contact",es:"Contacto"},
+ hero_roles:{it:"Freelance con P.IVA · Social Media Manager | Brand Strategist | Communication &amp; Marketing Specialist",en:"Freelance · Social Media Manager | Brand Strategist | Communication &amp; Marketing Specialist",es:"Freelance · Social Media Manager | Brand Strategist | Communication &amp; Marketing Specialist"},
+ hero_where:{it:"Modena · Ovunque (IT / EN / ES)",en:"Modena · Anywhere (IT / EN / ES)",es:"Módena · En cualquier lugar (IT / EN / ES)"},
+ hero_hi:{it:"ciao, che bello vederti qua!",en:"hi, so nice to see you here!",es:"¡hola, qué bien verte por aquí!"},
+ tag1:{it:"Strategia social media",en:"Social media strategy",es:"Estrategia en redes"},
+ tag2:{it:"Content creation",en:"Content creation",es:"Creación de contenidos"},
+ tag3:{it:"Brand strategy",en:"Brand strategy",es:"Brand strategy"},
+ tag4:{it:"Comunicazione &amp; marketing",en:"Communication &amp; marketing",es:"Comunicación y marketing"},
+ tag5:{it:"Influencer management",en:"Influencer management",es:"Influencer management"},
+ tag6:{it:"Gestione profili",en:"Account management",es:"Gestión de perfiles"},
+ tag7:{it:"Community",en:"Community",es:"Comunidad"},
+ tag8:{it:"Progetti in EN / ES",en:"Projects in EN / ES",es:"Proyectos en EN / ES"},
+ hero_line:{it:"Strategia, contenuti e campagne per brand che vogliono <em style=\"color:var(--bord)\">farsi notare.</em>",en:"Strategy, content and campaigns for brands that want to <em style=\"color:var(--bord)\">be noticed.</em>",es:"Estrategia, contenidos y campañas para marcas que quieren <em style=\"color:var(--bord)\">destacar.</em>"},
+ btn_talk:{it:"Parliamone →",en:"Let's talk →",es:"Hablemos →"},
+ btn_work:{it:"Guarda i lavori",en:"See my work",es:"Mira mis trabajos"},
+ exp_title:{it:"+5 anni di <em>strategia e creatività.</em>",en:"5+ years of <em>strategy and creativity.</em>",es:"+5 años de <em>estrategia y creatividad.</em>"},
+ exp_p1:{it:"Ho guidato la strategia social (e tutto quello che ne consegue) per oltre 100 clienti B2B e B2C, coordinando un team di junior e la produzione di contenuti, dall'idea al set e all'editing.",en:"I led social strategy (and everything that comes with it) for over 100 B2B and B2C clients, coordinating a team of juniors and content production, from the idea to the set and the editing.",es:"He dirigido la estrategia social (y todo lo que conlleva) de más de 100 clientes B2B y B2C, coordinando a un equipo de junior y la producción de contenidos, de la idea al set y a la edición."},
+ exp_p2:{it:"Food &amp; beverage, hospitality, lifestyle, retail e industria: settori diversi, un metodo chiaro guidato da una strategia.",en:"Food &amp; beverage, hospitality, lifestyle, retail and industry: different sectors, one clear method driven by strategy.",es:"Food &amp; beverage, hospitality, lifestyle, retail e industria: sectores distintos, un método claro guiado por una estrategia."},
+ stat1:{it:"anni di esperienza",en:"years of experience",es:"años de experiencia"},
+ stat2:{it:"clienti B2B e B2C",en:"B2B and B2C clients",es:"clientes B2B y B2C"},
+ stat3_big:{it:"Team",en:"Team",es:"Equipo"},
+ stat3:{it:"coordinamento e formazione di persone senza esperienza",en:"coordinating and training people with no experience",es:"coordinación y formación de personas sin experiencia"},
+ stat4:{it:"lingue di lavoro",en:"working languages",es:"idiomas de trabajo"},
+ serv_title:{it:"Cosa faccio? <em>Senza giri di parole.</em><br><span class='sub'>(viva la sintesi!)</span>",en:"What do I do? <em>No fluff.</em><br><span class='sub'>(long live brevity!)</span>",es:"¿Qué hago? <em>Sin rodeos.</em><br><span class='sub'>(¡viva la síntesis!)</span>"},
+ s1h:{it:"Strategia social",en:"Social strategy",es:"Estrategia social"},
+ s1p:{it:"Benchmark, obiettivi, posizionamento, target, linea editoriale e piano contenuti su misura per il tuo brand, con format e rubriche.",en:"Benchmark, goals, positioning, target, editorial line and a content plan tailored to your brand, with formats and recurring series.",es:"Benchmark, objetivos, posicionamiento, público, línea editorial y plan de contenidos a medida de tu marca, con formatos y secciones."},
+ s1t:{it:"Per brand e PMI",en:"For brands and SMEs",es:"Para marcas y pymes"},
+ s2h:{it:"Gestione dei profili",en:"Profile management",es:"Gestión de perfiles"},
+ s2p:{it:"Pianificazione, pubblicazione e monitoraggio dei tuoi canali.",en:"Planning, publishing and monitoring of your channels.",es:"Planificación, publicación y seguimiento de tus canales."},
+ s2t:{it:"Continuativo",en:"Ongoing",es:"Continuo"},
+ s3h:{it:"Content creation",en:"Content creation",es:"Creación de contenidos"},
+ s3p:{it:"Copy, grafiche, foto e video: dal concept allo script, fino alle riprese e all'editing.",en:"Copy, graphics, photo and video: from concept to script, through to shooting and editing.",es:"Copy, gráficas, foto y vídeo: del concepto al guion, hasta el rodaje y la edición."},
+ s3t:{it:"Foto · Video · Copy · Script",en:"Photo · Video · Copy · Script",es:"Foto · Vídeo · Copy · Guion"},
+ s4h:{it:"Community management",en:"Community management",es:"Community management"},
+ s4p:{it:"Dialogo con il tuo pubblico: commenti, messaggi e relazioni che restano.",en:"A conversation with your audience: comments, messages and relationships that last.",es:"Diálogo con tu público: comentarios, mensajes y relaciones que perduran."},
+ s4t:{it:"↑ Engagement",en:"↑ Engagement",es:"↑ Engagement"},
+ s5h:{it:"Formazione",en:"Training",es:"Formación"},
+ s5p:{it:"Corsi e sessioni per team e aziende che vogliono gestire i social in autonomia e gestire al meglio la comunicazione, sia offline che online.",en:"Courses and sessions for teams and companies that want to run social media on their own and manage communication better, both offline and online.",es:"Cursos y sesiones para equipos y empresas que quieren gestionar sus redes con autonomía y comunicar mejor, tanto offline como online."},
+ s5t:{it:"Per team",en:"For teams",es:"Para equipos"},
+ f_other:{it:"Altro / non lo so ancora",en:"Other / not sure yet",es:"Otro / aún no lo sé"},
+ lang_hand:{it:"¡hablamos! · Let's talk!",en:"¡hablamos! · Let's talk!",es:"¡hablamos! · Let's talk!"},
+ lang_title:{it:"Lavoro anche con progetti <em>fuori dall'Italia</em>, in inglese e spagnolo.",en:"I also work on projects <em>outside Italy</em>, in English and Spanish.",es:"También trabajo en proyectos <em>fuera de Italia</em>, en inglés y español."},
+ lang_text:{it:"Strategia, contenuti e community per brand e team internazionali, nella lingua del tuo pubblico.",en:"Strategy, content and community for international brands and teams, in your audience's language.",es:"Estrategia, contenidos y comunidad para marcas y equipos internacionales, en el idioma de tu público."},
+ port_title:{it:"Progetti",en:"Projects",es:"Proyectos"},
+ port_sub:{it:"Ogni progetto è un fascicolo: apri, sfoglia, guarda come lavoro.",en:"Every project is a folder: open it, flip through, see how I work.",es:"Cada proyecto es un expediente: ábrelo, hojéalo, mira cómo trabajo."},
+ pro_label:{it:"Progetto professionale",en:"Professional project",es:"Proyecto profesional"},
+ collab_label:{it:"Collaborazione professionale",en:"Professional collaboration",es:"Colaboración profesional"},
+ ciao_sub:{it:"Agenzia di comunicazione · Modena",en:"Communication agency · Modena",es:"Agencia de comunicación · Módena"},
+ ciao_p:{it:"Agenzia con sede a Modena che lavora con brand di food &amp; beverage, hospitality, lifestyle, retail e industria. Come Head of Social Media ho guidato strategia social e realizzazione di contenuti per oltre 100 clienti B2B e B2C, coordinando e formando junior social media e tirocinanti. Dall'analisi dei benchmark ai report, passando per l'impostazione e l'avvio della strategia social.",en:"Modena-based agency working with food &amp; beverage, hospitality, lifestyle, retail and industrial brands. As Head of Social Media I led social strategy and content production for over 100 B2B and B2C clients, coordinating and training junior social media specialists and interns. From benchmark analysis to reports, including the setup and launch of the social strategy.",es:"Agencia con sede en Módena que trabaja con marcas de food &amp; beverage, hospitality, lifestyle, retail e industria. Como Head of Social Media dirigí la estrategia social y la producción de contenidos de más de 100 clientes B2B y B2C, coordinando y formando a junior de redes sociales y becarios. Del análisis de benchmark a los informes, pasando por la definición y el lanzamiento de la estrategia social."},
+ four_p:{it:"Progetto di comunicazione in cui collaboro con un team di professionisti, in un ambiente stimolante e collaborativo. Mi occupo di strategia e social media e collaboro alla gestione del progetto.",en:"A communication project where I work with a team of professionals in a stimulating, collaborative environment. I handle strategy and social media and help manage the project.",es:"Proyecto de comunicación en el que colaboro con un equipo de profesionales, en un entorno estimulante y colaborativo. Me ocupo de estrategia y redes sociales y colaboro en la gestión del proyecto."},
+ p_colvin:{it:"E-commerce di fiori e piante · Social per i mercati italiano e spagnolo e gestione del canale influencer.",en:"Flowers and plants e-commerce · Social media for the Italian and Spanish markets and influencer channel management.",es:"E-commerce de flores y plantas · Redes sociales para los mercados italiano y español y gestión del canal de influencers."},
+ p_cocunat:{it:"Cosmetici toxic-free, brand digitale di Barcellona · Social per il mercato italiano e gestione del canale influencer.",en:"Toxic-free cosmetics, digital-native brand from Barcelona · Social media for the Italian market and influencer channel management.",es:"Cosmética toxic-free, marca digital de Barcelona · Redes sociales para el mercado italiano y gestión del canal de influencers."},
+ p_elvi:{it:"Centro estetico specializzato in manicure · Passion project: immagine coordinata, logo, strategia social e contenuti.",en:"Beauty studio specialized in manicures · Passion project: brand identity, logo, social strategy and content.",es:"Centro de estética especializado en manicura · Passion project: imagen de marca, logo, estrategia social y contenidos."},
+ p_mirel:{it:"Luxury hair salon · Passion project: immagine coordinata, logo, strategia social e contenuti.",en:"Luxury hair salon · Passion project: brand identity, logo, social strategy and content.",es:"Luxury hair salon · Passion project: imagen de marca, logo, estrategia social y contenidos."},
+ p_casa:{it:"Accademia calcistica per giovani talenti (SSD) · Strategia social e creazione di contenuti.",en:"Football academy for young talents (SSD) · Social strategy and content creation.",es:"Academia de fútbol para jóvenes talentos (SSD) · Estrategia social y creación de contenidos."},
+ p_opif:{it:"Ceramica made in Italy · Strategia social e creazione di contenuti.",en:"Made in Italy ceramics · Social strategy and content creation.",es:"Cerámica made in Italy · Estrategia social y creación de contenidos."},
+ form_title:{it:"Raccontami <em style=\"color:var(--bord)\">il tuo progetto.</em>",en:"Tell me about <em style=\"color:var(--bord)\">your project.</em>",es:"Cuéntame <em style=\"color:var(--bord)\">tu proyecto.</em>"},
+ f_name:{it:"Nome",en:"Name",es:"Nombre"},
+ f_brand:{it:"Brand",en:"Brand",es:"Marca"},
+ f_goal:{it:"Obiettivi",en:"Goals",es:"Objetivos"},
+ f_service:{it:"Che servizio stai cercando?",en:"What service are you looking for?",es:"¿Qué servicio buscas?"},
+ f_send:{it:"Invia",en:"Send",es:"Enviar"},
+ f_done:{it:"Grazie! Si apre la tua app di posta con il messaggio pronto: premi invio e ti rispondo il prima possibile.",en:"Thank you! Your email app opens with the message ready: hit send and I'll reply as soon as I can.",es:"¡Gracias! Se abre tu aplicación de correo con el mensaje listo: pulsa enviar y te respondo lo antes posible."},
+ words_title:{it:"Cosa dicono <em style=\"color:var(--bord)\">di me.</em>",en:"What people say <em style=\"color:var(--bord)\">about me.</em>",es:"Lo que dicen <em style=\"color:var(--bord)\">de mí.</em>"},
+ words_empty:{it:"Qui arriveranno le parole di chi ha lavorato con me. Vuoi essere il primo?",en:"Soon you'll find here the words of people who have worked with me. Want to be the first?",es:"Aquí llegarán las palabras de quienes han trabajado conmigo. ¿Quieres ser el primero?"},
+ leave_title:{it:"Hai lavorato con me? Lascia due righe.",en:"Have you worked with me? Leave a few lines.",es:"¿Has trabajado conmigo? Deja un par de líneas."},
+ leave_text:{it:"Il tuo commento diventa un bigliettino su questa pagina, dopo la mia approvazione.",en:"Your comment becomes a little note on this page, once I've approved it.",es:"Tu comentario se convierte en una notita en esta página, tras mi aprobación."},
+ leave_btn:{it:"Lascia il tuo commento →",en:"Leave your comment →",es:"Deja tu comentario →"},
+ cont_title:{it:"Parliamone<span style=\"color:var(--blue)\">.</span><br><em>Hablemos.</em>",en:"Let's talk<span style=\"color:var(--blue)\">.</span><br><em>Hablemos.</em>",es:"Hablemos<span style=\"color:var(--blue)\">.</span><br><em>Let's talk.</em>"},
+ foot_where:{it:"Modena · IT / EN / ES",en:"Modena · IT / EN / ES",es:"Módena · IT / EN / ES"}
+};
+var STRIP = {
+ it:["Social media strategy","Content creation","Brand strategy","Comunicazione &amp; marketing","Influencer management","Gestione profili","Community management","Campagne","Progetti in inglese &amp; spagnolo","Trasferte disponibili"],
+ en:["Social media strategy","Content creation","Brand strategy","Communication &amp; marketing","Influencer management","Account management","Community management","Campaigns","Projects in English &amp; Spanish","Available to travel"],
+ es:["Social media strategy","Content creation","Brand strategy","Comunicación y marketing","Influencer management","Gestión de perfiles","Community management","Campañas","Proyectos en inglés y español","Disponible para viajar"]
+};
+var lang = "it", notesData = [];
+
+function renderStrip(){
+  document.getElementById("strip").innerHTML = STRIP[lang].map(function(s){return "<span>"+s+"</span>";}).join('<span aria-hidden="true">✱</span>');
+}
+var NOTE_STYLES = [
+  "background:#FBF6EC;border:1.5px solid var(--bord);transform:rotate(-3deg);box-shadow:6px 8px 0 var(--blue)",
+  "background:var(--blue);border:1.5px solid var(--bord);transform:rotate(2deg) translateY(24px)",
+  "background:var(--bord);color:var(--cream);transform:rotate(-1.5deg)"
+];
+function renderNotes(){
+  var box = document.getElementById("notes");
+  box.innerHTML = "";
+  if(!notesData.length){
+    var d = document.createElement("div");
+    d.className = "note";
+    d.setAttribute("style", NOTE_STYLES[0]);
+    d.innerHTML = '<div class="q" style="color:var(--bord)">“</div><p>'+T.words_empty[lang]+'</p><div class="who" style="color:var(--mute)">Marilisa</div>';
+    box.appendChild(d);
+    return;
+  }
+  notesData.forEach(function(n,i){
+    var d = document.createElement("div");
+    d.className = "note";
+    d.setAttribute("style", NOTE_STYLES[i % 3]);
+    var q = document.createElement("div"); q.className = "q"; q.textContent = "“"; q.style.color = (i%3===2) ? "var(--blue)" : "var(--bord)";
+    var p = document.createElement("p"); p.textContent = n.text;
+    var w = document.createElement("div"); w.className = "who"; w.textContent = n.name + (n.role ? " · " + n.role : "");
+    if(i%3===2) w.style.color = "var(--blue)"; else if(i%3===0) w.style.color = "var(--mute)";
+    d.appendChild(q); d.appendChild(p); d.appendChild(w);
+    box.appendChild(d);
+  });
+}
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-t]").forEach(function(e){
+    var k = e.getAttribute("data-t");
+    if(T[k]) e.innerHTML = T[k][l];
+  });
+  document.querySelectorAll("#langs button").forEach(function(b){ b.className = (b.dataset.lang===l) ? "on" : ""; });
+  renderStrip(); renderNotes();
+  try{ localStorage.setItem("lang", l); }catch(x){}
+}
+document.querySelectorAll("#langs button").forEach(function(b){ b.addEventListener("click", function(){ setLang(b.dataset.lang); }); });
+
+/* CSV semplice (gestisce virgolette) */
+function parseCSV(t){
+  var rows=[],r=[],c="",q=false;
+  for(var i=0;i<t.length;i++){
+    var ch=t[i];
+    if(q){ if(ch==='"'){ if(t[i+1]==='"'){c+='"';i++;} else q=false; } else c+=ch; }
+    else if(ch==='"') q=true;
+    else if(ch===','){ r.push(c); c=""; }
+    else if(ch==='\n'||ch==='\r'){ if(ch==='\r'&&t[i+1]==='\n')i++; r.push(c); c=""; rows.push(r); r=[]; }
+    else c+=ch;
+  }
+  if(c!==""||r.length){ r.push(c); rows.push(r); }
+  return rows;
+}
+function loadNotes(){
+  if(!SHEET_CSV) return;
+  fetch(SHEET_CSV).then(function(r){return r.text();}).then(function(t){
+    notesData = parseCSV(t).filter(function(r){return r.length>=3 && r[2] && r[2].trim();}).map(function(r){
+      return {name:(r[0]||"").trim(), role:(r[1]||"").trim(), text:r[2].trim()};
+    }).reverse();
+    renderNotes();
+  }).catch(function(){});
+}
+
+/* Form contatti: apre la posta con il messaggio pronto (sostituibile con Formspree/Netlify) */
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = e.target;
+  if(f.website.value) return;
+  var body = "Nome: "+f.name.value+"\nBrand: "+f.brand.value+"\nServizio: "+f.service.value+"\n\nObiettivi:\n"+f.goal.value;
+  var subj = "Nuovo contatto dal sito – "+f.name.value;
+  window.location.href = "mailto:"+EMAIL+"?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
+  document.getElementById("formMsg").textContent = T.f_done[lang];
+});
+
+if(FORM_URL){ var lb = document.getElementById("leaveBtn"); lb.href = FORM_URL; lb.style.display = "inline-block"; }
+if(INSTAGRAM){ var ib = document.getElementById("igBtn"); ib.href = INSTAGRAM; ib.style.display = "inline-block"; }
+
+var s = "it"; try{ s = localStorage.getItem("lang") || "it"; }catch(x){}
+setLang(s);
+loadNotes();
+</script>
+</body>
+</html>
