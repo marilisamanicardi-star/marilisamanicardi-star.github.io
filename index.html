@@ -76,11 +76,13 @@ dialog.pm::backdrop{background:rgba(42,26,29,.62)}
 .pm .x{position:sticky;top:0;float:right;margin:-8px -10px 0 0;border:2px solid var(--bord);background:var(--cream);color:var(--bord);border-radius:99px;padding:8px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;z-index:2}
 .pm h3{margin:0 0 8px;font-family:'Fraunces',serif;font-weight:500;font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;padding-right:90px}
 .pm .l{margin:12px 0 0}.pm .l a{color:var(--bord);font-weight:700}
-.pm .item video{display:block;width:100%;height:auto;background:#000}
+.pm .vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fddce7}
 .pm .d{margin:0;max-width:680px;font-size:16px;line-height:1.55;color:var(--mute)}
-.pm .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:26px;align-items:start}
+.pm .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:22px;align-items:start}
+.pm .pic{aspect-ratio:4/5;background:var(--blue)}
+.pm .item .pimg{display:block;width:100%;height:100%;object-fit:cover}
+.pm .item .pimg.contain{object-fit:contain;background:var(--cream)}
 .pm .item{border:2px solid var(--bord);border-radius:18px;overflow:hidden;background:var(--cream2)}
-.pm .item img{display:block;width:100%;height:auto}
 .pm .vid{position:relative;aspect-ratio:var(--r,16/9);background:var(--blue)}
 .pm .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .pm .vid button{position:absolute;inset:0;width:100%;height:100%;border:0;cursor:pointer;background-color:var(--blue);background-image:radial-gradient(var(--cream) 20%,transparent 21%);background-size:22px 22px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;font:inherit;font-weight:700;color:var(--bord)}
@@ -315,7 +317,7 @@ dialog.pm::backdrop{background:rgba(42,26,29,.62)}
   </div>
 </div>
 
-<dialog id="pm" class="pm" aria-labelledby="pmT"><div class="in"><button type="button" class="x" id="pmX" data-t="close_btn"></button><h3 id="pmT"></h3><p class="d" id="pmD"></p><p class="l" id="pmL"></p><div class="grid" id="pmG"></div></div></dialog>
+<dialog id="pm" class="pm" aria-labelledby="pmT"><div class="in"><button type="button" class="x" id="pmX" data-t="close_btn"></button><h3 id="pmT"></h3><p class="d" id="pmD"></p><p class="l" id="pmL"></p><div id="pmG"></div></div></dialog>
 
 <script>
 /* ===== IMPOSTAZIONI DA COMPLETARE (link che arrivano dopo) ===== */
@@ -504,14 +506,11 @@ var PROJECTS = {
   colvin:  [],
   cocunat: [
     {src:"https://youtube.com/shorts/C9KSfVZ1Fy8", ratio:"9/16"},
-    {src:"https://youtube.com/shorts/TKYr-824rMQ", ratio:"9/16"},
-    {src:"https://youtube.com/shorts/S1ULpYimMFw", ratio:"9/16"},
     {src:"https://vimeo.com/968135331", ratio:"9/16"},
     {src:"https://vimeo.com/968135467", ratio:"9/16"},
-    {src:"https://vimeo.com/968133519", ratio:"9/16"},
     {src:"https://vimeo.com/968133423", ratio:"9/16"},
     {src:"img/cocunat-video.mp4", poster:"img/cocunat-video-poster.jpg"},
-    "img/cocunat-1.jpg",
+    {src:"img/cocunat-1.jpg", fit:"contain"},
     "img/cocunat-2.jpg",
     "img/cocunat-3.jpg",
     "img/cocunat-4.jpg",
@@ -542,11 +541,14 @@ function mediaEl(it){
   var src = (typeof it === "string") ? it : it.src, ratio = (typeof it === "object" && it.ratio) ? it.ratio : "16/9";
   var d = document.createElement("div"); d.className = "item";
   if(/youtu/.test(src) && /shorts\//.test(src)) ratio = "9/16";
+  var isVid = /\.mp4(\?|$)/i.test(src) || /vimeo\.com|youtu/.test(src);
+  d.setAttribute("data-kind", isVid ? "v" : "p");
   if(/\.mp4(\?|$)/i.test(src)){
+    var mv = document.createElement("div"); mv.className = "vid"; mv.style.setProperty("--r", "9/16");
     var vd = document.createElement("video"); vd.controls = true; vd.preload = "none"; vd.playsInline = true;
-    vd.src = src; if(typeof it === "object" && it.poster) vd.poster = it.poster; d.appendChild(vd);
+    vd.src = src; if(typeof it === "object" && it.poster) vd.poster = it.poster; mv.appendChild(vd); d.appendChild(mv);
   } else if(/vimeo\.com|youtu/.test(src)){
-    var v = document.createElement("div"); v.className = "vid"; v.style.setProperty("--r", ratio);
+    var v = document.createElement("div"); v.className = "vid"; v.style.setProperty("--r", "9/16");
     var b = document.createElement("button"); b.type = "button";
     b.innerHTML = '<i></i><span>' + T.play_btn[lang] + '</span>';
     b.addEventListener("click", function(){
@@ -556,7 +558,9 @@ function mediaEl(it){
     });
     v.appendChild(b); d.appendChild(v);
   } else {
-    var im = document.createElement("img"); im.src = src; im.alt = ""; im.loading = "lazy"; d.appendChild(im);
+    var pw = document.createElement("div"); pw.className = "pic";
+    var im = document.createElement("img"); im.src = src; im.alt = ""; im.loading = "lazy"; im.className = "pimg" + ((typeof it === "object" && it.fit === "contain") ? " contain" : "");
+    pw.appendChild(im); d.appendChild(pw);
   }
   return d;
 }
@@ -566,7 +570,9 @@ function openProject(title, desc, items, link){
   var pl = document.getElementById("pmL"); pl.innerHTML = "";
   (link || []).forEach(function(l, n){ if(n) pl.appendChild(document.createTextNode("  ·  ")); var a = document.createElement("a"); a.href = l.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = l.label + " →"; pl.appendChild(a); });
   var g = document.getElementById("pmG"); g.innerHTML = "";
-  items.forEach(function(it){ g.appendChild(mediaEl(it)); });
+  var gv = document.createElement("div"), gp = document.createElement("div"); gv.className = gp.className = "grid";
+  items.forEach(function(it){ var e = mediaEl(it); (e.getAttribute("data-kind") === "v" ? gv : gp).appendChild(e); });
+  if(gv.children.length) g.appendChild(gv); if(gp.children.length) g.appendChild(gp);
   var dlg = document.getElementById("pm");
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
 }
